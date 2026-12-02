@@ -25,7 +25,7 @@ def sha(path):
 
 
 def compile_source(compiler, source, target, includes, environment, cxx=True, defines=()):
-    subprocess.run([str(compiler), "-std=c++17" if cxx else "-std=c11", "-O2", "-Wall", "-Wextra", "-Werror",
+    subprocess.run([str(compiler), "-std=c++20" if cxx else "-std=c11", "-O2", "-Wall", "-Wextra", "-Werror",
                     "-Wno-missing-field-initializers", "-Wno-unused-parameter", *["-D" + x for x in defines],
                     *["-I" + str(x) for x in includes], "-c", str(source), "-o", str(target)],
                    env=environment, check=True)

@@ -133,7 +133,7 @@ def main():
                                              for b in launch['bindings'] if b['kind']==3}
     family=[name for name in selected if name in FAMILIES]
     if family:
-        execute('build-synth',['g++','-std=c++17','-O2','-I',lib/'model',lib/'model/model.cpp',lib/'model/launch_synth.cpp','-o',synth])
+        execute('build-synth',['g++','-std=c++20','-O2','-I',lib/'model',lib/'model/model.cpp',lib/'model/launch_synth.cpp','-o',synth])
         execute('trace-tables',[sys.executable,'-u',lib/'trace_tables.py',args.out/'tables',*family,'--model',synth])
         print('Reconstructed family tables',flush=True)
     for name in selected:

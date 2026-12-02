@@ -1,7 +1,7 @@
 # The ps5_helixsr runtime
 
 `include/ps5helixsr/ps5_helixsr.h` is the whole interface: a C header with a
-C++17 implementation behind it (`src/ps5_helixsr.cpp`, `src/runtime_plan.cpp`,
+C++20 implementation behind it (`src/ps5_helixsr.cpp`, `src/runtime_plan.cpp`,
 HelixSR's host model in `third_party/helixsr/model` and the generated shader
 table). An application compiles those sources with its own; the frame runner
 and the showcase show how (`tools/build_runner.py`, `build_title`).

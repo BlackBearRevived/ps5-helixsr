@@ -38,7 +38,7 @@ not upload it, attach it or pass it on.
 ## Requirements
 
 - Ubuntu 26.04 provides the `glslangValidator` and SPIRV-Tools versions used in CI.
-  Install Python 3.11+ with NumPy and Pillow, CMake, a C and C++17 compiler, `make`,
+  Install Python 3.11+ with NumPy and Pillow, CMake, a C and C++20 compiler, `make`,
   `glslangValidator` and SPIRV-Tools (`spirv-opt`, `spirv-val`), DejaVu Sans
   (`fonts-dejavu-core`) for the showcase; Mako and PyYAML for the driver's
   shader compiler. The PS5 build uses Clang and LLD 18 and 21. The boilerplate
